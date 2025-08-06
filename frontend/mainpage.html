@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ticktask</title>
+    <link rel="stylesheet" href="css/mainpage.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <img src="ticktask-logo.png" alt="Ticktask Logo" />
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#">Dashboard</a></li>
+          <li><a href="#">Add Task</a></li>
+          <li><a href="#">Inbox</a></li>
+          <li><a href="#">Today</a></li>
+          <li><a href="#">Upcoming</a></li>
+        </ul>
+      </nav>
+
+      <nav class="down-nav">
+        <ul>
+          <li><a href="#">Invite Members</a></li>
+          <li><a href="#">Log Out</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">Help & Resources</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="dashboard-main">
+      <header class="top-bar">
+        <input type="text" placeholder="Search" />
+        <div class="user-profile">
+          <p class="user-name">Anya Pradhan</p>
+          <img src="profileicon.png" alt="User Profile" />
+        </div>
+      </header>
+
+      <section class="greeting">
+        <h2>Good Morning, <span class="username">Anya!</span></h2>
+        <p class="date-info">Thursday, July 3</p>
+      </section>
+
+      <section class="dashboard-card">
+        <div class="todo-card">
+          <div class="card-header">
+            <h3>To-Do</h3>
+            <button>Add Task</button>
+          </div>
+          <ul class="task-list">
+            <li class="task-item">
+              <p class="task-title">Attend Nishcal's Birthday Party</p>
+              <p class="priority high">Priority: High</p>
+              <p class="status in-progress">Status: In Progress</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="taskstatus-card">
+          <div class="card-header">
+            <h3>Task Status</h3>
+          </div>
+          <div class="status-charts">
+            <div>
+              <p class="percent complete">52%</p>
+              <p class="chart-label">Completed</p>
+            </div>
+            <div>
+              <p class="percent inprogress">30%</p>
+              <p class="chart-label">In Progress</p>
+            </div>
+          </div>
+        </div>
+        <div class="completed-box">
+          <div class="card-header">
+            <h3>Completed Task</h3>
+          </div>
+          <ul class="task-list">
+            <li class="task-item">
+              <p class="task-title">Walk the Dog</p>
+              <p class="task-desc">
+                Take the dog to the park and bring treats as well
+              </p>
+              <p class="status completed">Status: Completed</p>
+              <p class="completed-date">Completed 1 day ago</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #c1d3c0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Sign Up Card */
+.signup-card {
+  background-color: white;
+  padding: 30px 25px;
+  border-radius: 16px;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  margin-right: 80px;
+}
+
+.signup-card h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.signup-card input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 20px;
+  background-color: #e5e5e5;
+}
+
+.signup-card .password-wrapper {
+  position: relative;
+}
+
+.signup-card .password-wrapper input {
+  padding-right: 40px;
+}
+
+.signup-card .password-wrapper .eye-icon {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+/* Create Account Button */
+.signup-card button.create-account {
+  width: 100%;
+  padding: 12px;
+  border-radius: 20px;
+  background-color: #3b615a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  margin-bottom: 15px;
+}
+
+/* OR Divider */
+.signup-card .or {
+  text-align: center;
+  margin: 10px 0;
+  color: #888;
+}
+
+/* Social Login Buttons */
+.social-button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.google {
+  background-color: white;
+  border: 1px solid #ccc;
+}
+
+.facebook {
+  background-color: #3b5998;
+  color: white;
+}
+
+.apple {
+  background-color: black;
+  color: white;
+}
+
+/* Right Side Features Section */
+.right-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 30px;
+  max-width: 600px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #333;
+}
+
+.feature img {
+  width: 50px;
+  height: 50px;
+}
+
+.feature p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Optional illustration styling */
+.feature-text span {
+  display: block;
+  font-weight: bold;
+}

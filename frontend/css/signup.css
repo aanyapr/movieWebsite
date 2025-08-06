@@ -1,0 +1,141 @@
+/* style.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #c5d6be;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px 40px;
+}
+
+/* Logo */
+img[alt="Ticktask Logo"] {
+  width: 140px;
+  margin-bottom: 20px;
+}
+
+/* Main container */
+.main-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: 494px;
+  width: 440px;
+}
+
+/* Signup box styling */
+.signup-box {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 40px;
+
+  margin-right: 50px;
+}
+
+.signup-box h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #2d2d2d;
+}
+
+.form {
+  margin-bottom: 15px;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 376px;
+  height: 41px;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background-color: #e5e5e5;
+  margin-top: 5px;
+}
+
+button[type="submit"] {
+  width: 363px;
+  height: 41px;
+  padding: 10px;
+  background-color: #4c726d;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.separator {
+  text-align: center;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+/* Social buttons */
+.social-login button {
+  width: 363px;
+  height: 41px;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 10px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.google-btn {
+  width: 363px;
+  height: 41px;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+}
+
+.facebook-btn {
+  width: 363px;
+  height: 41px;
+  background-color: #3b5998;
+  color: white;
+}
+
+.apple-btn {
+  width: 363px;
+  height: 41px;
+  background-color: black;
+  color: white;
+}
+
+/* Right-side illustration section */
+.image-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 60px;
+  align-items: center;
+}
+
+.pic-item {
+  text-align: center;
+  width: 188px;
+  height: 164px;
+}
+
+.pic-item img {
+  height: 70px;
+  margin-bottom: 10px;
+}
+
+.pic-item p {
+  font-size: 14px;
+  color: #333;
+}
+
+.pic-item strong {
+  font-size: 16px;
+}

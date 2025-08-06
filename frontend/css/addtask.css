@@ -1,0 +1,91 @@
+body {
+  background: linear-gradient(to bottom right, #d7e8c8, #45625c);
+  font-family: "Inter", sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 60px;
+}
+
+.logo {
+  height: 109px;
+  width: 180px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.signup-btn {
+  background-color: #506967;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+}
+
+main {
+  text-align: center;
+  padding-top: 80px;
+}
+
+.headli nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+main {
+  text-align: center;
+  padding-top: 80px;
+}
+
+h1 {
+  font-size: 36px;
+  color: #1e1e1e;
+  font-weight: bold;
+}
+
+.subtext {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #4a4a4a;
+}
+.getstarted-btn {
+  margin-top: 30px;
+  padding: 12px 30px;
+  font-size: 16px;
+  background: linear-gradient(to right, #d9d9d9, #8aa899);
+  color: #1e1e1e;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.illustration {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  bottom: 5px;
+}
+
+.illustration img {
+  width: 700px;
+  height: 479px;
+  object-fit: contain;
+}
